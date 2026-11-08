@@ -1,0 +1,3 @@
+# Claude Code per-machine settings: "don't ask again" approvals are saved here verbatim,
+# including any token typed into an approved command. Never commit it.
+.claude/settings.local.json
