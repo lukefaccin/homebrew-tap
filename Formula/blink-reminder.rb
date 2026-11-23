@@ -2,8 +2,8 @@ class BlinkReminder < Formula
   desc "Menu bar app that reminds you to look 20 meters away"
   homepage "https://github.com/lukefaccin/blink-reminder"
   url "https://github.com/lukefaccin/blink-reminder.git",
-      tag:      "v1.1.0",
-      revision: "5f70307cefa9c43dabe126969fe213f8d9390aca"
+      tag:      "v1.1.1",
+      revision: "2e07482e798d20d1703439c1e6594c64056845dd"
   license "Apache-2.0"
   head "https://github.com/lukefaccin/blink-reminder.git", branch: "main"
 
